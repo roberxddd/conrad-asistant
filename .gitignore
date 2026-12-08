@@ -1,0 +1,26 @@
+# Secretos / credenciales
+.env
+*.env
+.env.*
+!.env.example
+auth.json
+*.pem
+*.key
+
+# Memoria y datos personales
+memoria/
+*.log
+state.json
+
+# Dependencias / builds
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
